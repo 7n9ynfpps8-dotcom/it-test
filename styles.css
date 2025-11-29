@@ -1,0 +1,24 @@
+h1{
+    font-size: large;
+    
+}
+
+ul{
+ text-align: ;   
+ /* テキスト配置 */
+ list-style: none;
+ /* リストの点を消す */
+ display: flex;
+ /* リストの文字横並び */
+}
+
+.prof{
+    margin-right: 50px ;
+    margin-left: 600px;
+}
+.skill{
+    margin-right:50px ;
+}
+.irai{
+
+}
